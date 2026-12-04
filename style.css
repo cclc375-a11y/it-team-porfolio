@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+
+body {
+font-family: Arial, sans-serif;
+background-color: #f1f5f9;
+color: #1e293b;
+line-height: 1.6;
+}
+
+header {
+background-color: #0f172a;
+color: white;
+padding: 25px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+button {
+background-color: #0284c7;
+color: white;
+border: none;
+padding: 12px 20px;
+border-radius: 6px;
+cursor: pointer;
+}
+
+.hero {
+text-align: center;
+padding: 80px 20px;
+background-color: #dbeafe;
+}
+
+.hero h2 {
+font-size: 36px;
+margin-bottom: 15px;
+}
+
+.team {
+padding: 50px 20px;
+text-align: center;
+}
+
+.cards {
+display: flex;
+justify-content: center;
+gap: 25px;
+flex-wrap: wrap;
+margin-top: 30px;
+}
+
+.card {
+background-color: white;
+padding: 30px;
+width: 250px;
+border-radius: 12px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+color: #0284c7;
+margin-bottom: 10px;
+}
+
+.contact {
+text-align: center;
+padding: 50px 20px;
+}
+
+input {
+padding: 12px;
+margin: 10px;
+border: 1px solid #ccc;
+border-radius: 6px;
+}
+
+footer {
+background-color: #0f172a;
+color: white;
+text-align: center;
+padding: 20px;
+}
+
+.dark-mode {
+background-color: #0f172a;
+color: white;
+}
+
+.dark-mode .card {
+background-color: #1e293b;
+color: white;
+}
+
+.dark-mode .hero {
+background-color: #334155;
+color: white;
+}
